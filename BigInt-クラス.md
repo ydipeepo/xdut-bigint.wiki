@@ -61,7 +61,7 @@
 ### `INT_MAX`
 <sup>`: BigInt`</sup>
 
-$2^{63}-1$ を表す `BigInt` を作成します。
+$2^{63}-1$ を表す `BigInt`。
 
 > [!NOTE]
 > `BigInt` で表現できる最大値ではありません。
