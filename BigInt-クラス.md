@@ -217,7 +217,7 @@ $2^{63}-1$ を表す `BigInt`。
 <br />
 
 ### `to_string`
-<sup>`() -> String`</sup>
+<sup>`() -> String`</sup> <sup>**override**</sup>
 
 この `BigInt` を `String` 型として表現される文字列に変換します。
 
