@@ -34,7 +34,7 @@
 * [`divide`](#divide)
 * [`modulo`](#modulo)
 * [`to_int`](#to_int)
-* [`to_string`](#to_string)
+* [`to_string`](#to_string) <sup>**override**</sup>
 
 <br />
 
