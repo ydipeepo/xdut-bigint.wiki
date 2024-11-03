@@ -4,6 +4,6 @@
 
 XDUT Big Integer は以下のクラスを定義します。
 
-* [BigInt](./BigInt-クラス)
+* [`BigInt`](./bigint-クラス)
 
 <br />
